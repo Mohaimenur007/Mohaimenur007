@@ -5,13 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://mohaimenur007.github.io/"><img src="https://img.shields.io/badge/Portfolio-mohaimenur007.github.io-8E9A74?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=4B5639" alt="Portfolio: mohaimenur007.github.io"></a>
-  <a href="https://mohaimenur007.github.io/Mohaimenur_Rahman_CV.pdf"><img src="https://img.shields.io/badge/CV-Download_PDF-8E9A74?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=4B5639" alt="CV: download PDF"></a>
-  <br>
-  <img src="https://img.shields.io/badge/AIUB-CSE_Undergraduate-8E9A74?style=for-the-badge&labelColor=4B5639" alt="AIUB: CSE undergraduate">
-  <img src="https://img.shields.io/badge/Based_in-Dhaka-8E9A74?style=for-the-badge&labelColor=4B5639" alt="Based in Dhaka">
-  <a href="https://www.linkedin.com/in/mohaimenur-rahman-317b82251/"><img src="https://img.shields.io/badge/LinkedIn-Mohaimenur_Rahman-8E9A74?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=4B5639" alt="LinkedIn: Mohaimenur Rahman"></a>
-  <a href="mailto:mohaimenurrahmanmahin6883@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-8E9A74?style=for-the-badge&logo=gmail&logoColor=white&labelColor=4B5639" alt="Email: mohaimenurrahmanmahin6883@gmail.com"></a>
+  <a href="https://mohaimenur007.github.io/"><img src="assets/badge-website.svg" height="28" alt="Website: mohaimenur007.github.io"></a>
+  <a href="https://www.linkedin.com/in/mohaimenur-rahman-317b82251/"><img src="assets/badge-linkedin.svg" height="28" alt="LinkedIn: connect"></a>
+  <a href="mailto:mohaimenurrahmanmahin6883@gmail.com"><img src="assets/badge-email.svg" height="28" alt="Email: mohaimenurrahmanmahin6883@gmail.com"></a>
+  <a href="https://mohaimenur007.github.io/Mohaimenur_Rahman_CV.pdf"><img src="assets/badge-cv.svg" height="28" alt="CV: PDF"></a>
 </p>
 
 I'm **Mohaimenur Rahman Mahin**, a Computer Science and Engineering undergraduate at American International University-Bangladesh (AIUB) in Dhaka. I'm interested in machine learning and data science, and I'm doing research in both. I'm looking for data internships and research opportunities.
