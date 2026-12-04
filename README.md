@@ -1,22 +1,22 @@
 <p>
-  <a href="https://mohaimenur007.github.io/">
+  <a href="https://mohaimenur007.github.io/mahinuss.com/">
     <img src="assets/hero.gif" width="100%" alt="Hi, I'm Mahin. A 3D version of me with glasses looks at you, blinks and glances at the title. CSE undergraduate at AIUB. Where data meets the real world.">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://mohaimenur007.github.io/"><img src="assets/badge-website.svg" height="28" alt="Website: mahinuss.com"></a>
+  <a href="https://mohaimenur007.github.io/mahinuss.com/"><img src="assets/badge-website.svg" height="28" alt="Website: mahinuss.com"></a>
   <a href="https://www.linkedin.com/in/mohaimenur-rahman-317b82251/"><img src="assets/badge-linkedin.svg" height="28" alt="LinkedIn: connect"></a>
   <a href="mailto:mohaimenurrahmanmahin6883@gmail.com"><img src="assets/badge-email.svg" height="28" alt="Email: mohaimenurrahmanmahin6883@gmail.com"></a>
 </p>
 
 I'm **Mohaimenur Rahman Mahin**, a Computer Science and Engineering undergraduate at American International University-Bangladesh (AIUB) in Dhaka. I'm interested in machine learning and data science, and I'm doing research in both. I'm looking for data internships and research opportunities.
 
-**See my full portfolio, with projects and research, at [mahinuss.com](https://mohaimenur007.github.io/).**
+**See my full portfolio, with projects and research, at [mahinuss.com](https://mohaimenur007.github.io/mahinuss.com/).**
 
 ### Things I've built
 
-<a href="https://mohaimenur007.github.io/">
+<a href="https://mohaimenur007.github.io/mahinuss.com/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg">
     <img src="assets/card-portfolio.svg" width="100%" alt="3D Portfolio, my personal site: scroll is the camera, a three.js portfolio that flies across a hex-tile delta, with depth of field, bloom and a figure that follows your cursor. three.js, JavaScript, WebGL. mahinuss.com">
@@ -55,4 +55,4 @@ Machine learning on health and environmental data, from cleaning the data to the
 
 <br><br>
 
-<p align="center"><sub>MACHINE LEARNING · DATA SCIENCE &nbsp;—&nbsp; <a href="https://mohaimenur007.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/mohaimenur-rahman-317b82251/">LinkedIn</a></sub></p>
+<p align="center"><sub>MACHINE LEARNING · DATA SCIENCE &nbsp;—&nbsp; <a href="https://mohaimenur007.github.io/mahinuss.com/">Portfolio</a> · <a href="https://www.linkedin.com/in/mohaimenur-rahman-317b82251/">LinkedIn</a></sub></p>
