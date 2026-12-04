@@ -20,6 +20,13 @@ I'm **Mohaimenur Rahman Mahin**, a Computer Science and Engineering undergraduat
 
 ### Things I've built
 
+<a href="https://mohaimenur007.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg">
+    <img src="assets/card-portfolio.svg" width="100%" alt="3D Portfolio, my personal site: scroll is the camera, a three.js portfolio that flies across a hex-tile delta, with depth of field, bloom and a figure that follows your cursor. three.js, JavaScript, WebGL. mohaimenur007.github.io">
+  </picture>
+</a>
+
 <a href="https://github.com/Mohaimenur007/MY-PROJECT-1.2">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-lostly-dark.svg">
