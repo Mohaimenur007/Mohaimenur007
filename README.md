@@ -37,18 +37,11 @@ Machine learning on health and environmental data, from cleaning the data to the
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/research-mangrove-dark.svg"><img src="assets/research-mangrove.svg" width="32%" alt="Mangrove Aquaculture, literature review: integrated vs non-integrated systems from environmental and microbial features."></picture>
 </p>
 
-### Skills
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills.svg" width="100%" alt="Skills. Data and machine learning: Machine Learning, Data Analysis, Statistical Analysis, Python, SQL, R. Web development: PHP, MySQL, HTML and CSS, Bootstrap 5, Web Security. Hardware and tools: ESP32, Microsoft Office, Documentation, Git and GitHub.">
-</picture>
-
 ### Toolbox
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,r,mysql,php,html,css,bootstrap,git,github,vscode&theme=dark">
-  <img src="https://skillicons.dev/icons?i=py,r,mysql,php,html,css,bootstrap,git,github,vscode&theme=light" alt="Python, R, MySQL, PHP, HTML, CSS, Bootstrap, Git, GitHub, VS Code">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
+  <img src="assets/toolbox.svg" width="100%" alt="Toolbox. Data and machine learning: Machine Learning, Data Analysis, Statistics, Python, SQL, R. Web development: PHP, MySQL, HTML and CSS, Bootstrap 5, Web Security. Hardware and tools: ESP32, Microsoft Office, Documentation, Git and GitHub.">
 </picture>
 
 <br><br>
