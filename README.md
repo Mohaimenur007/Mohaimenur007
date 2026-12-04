@@ -1,6 +1,6 @@
 <p>
   <a href="https://www.linkedin.com/in/mohaimenur-rahman-317b82251/">
-    <img src="assets/hero.svg" width="100%" alt="Hi, I'm Mahin. An illustrated me with round glasses glances at the title and back. CSE undergraduate at AIUB. Where data meets the real world.">
+    <img src="assets/hero.gif" width="100%" alt="Hi, I'm Mahin. A 3D clay version of me with round glasses glances at the title and back. CSE undergraduate at AIUB. Where data meets the real world.">
   </a>
 </p>
 
