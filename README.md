@@ -8,7 +8,6 @@
   <a href="https://mohaimenur007.github.io/"><img src="assets/badge-website.svg" height="28" alt="Website: mahinuss.com"></a>
   <a href="https://www.linkedin.com/in/mohaimenur-rahman-317b82251/"><img src="assets/badge-linkedin.svg" height="28" alt="LinkedIn: connect"></a>
   <a href="mailto:mohaimenurrahmanmahin6883@gmail.com"><img src="assets/badge-email.svg" height="28" alt="Email: mohaimenurrahmanmahin6883@gmail.com"></a>
-  <a href="https://mohaimenur007.github.io/Mohaimenur_Rahman_CV.pdf"><img src="assets/badge-cv.svg" height="28" alt="CV: PDF"></a>
 </p>
 
 I'm **Mohaimenur Rahman Mahin**, a Computer Science and Engineering undergraduate at American International University-Bangladesh (AIUB) in Dhaka. I'm interested in machine learning and data science, and I'm doing research in both. I'm looking for data internships and research opportunities.
