@@ -48,7 +48,7 @@ Machine learning on health and environmental data, from cleaning the data to the
 ### Toolbox
 
 <a href="https://github.com/Mohaimenur007">
-  <img src="https://skillicons.dev/icons?i=py,r,mysql,php,html,css,bootstrap,git,github&theme=dark" alt="Python, R, MySQL, PHP, HTML, CSS, Bootstrap, Git, GitHub">
+  <img src="https://skillicons.dev/icons?i=py,r,mysql,php,js,html,css,bootstrap,git,github&theme=dark" alt="Python, R, MySQL, PHP, JavaScript, HTML, CSS, Bootstrap, Git, GitHub">
 </a>
 
 <sub>Also: machine learning · data analysis · statistical analysis · web security · ESP32 · Microsoft Office · documentation</sub>
