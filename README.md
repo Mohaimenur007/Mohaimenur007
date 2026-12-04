@@ -1,10 +1,13 @@
 <p>
-  <a href="https://www.linkedin.com/in/mohaimenur-rahman-317b82251/">
+  <a href="https://mohaimenur007.github.io/">
     <img src="assets/hero.gif" width="100%" alt="Hi, I'm Mahin. A 3D version of me with glasses looks at you, blinks and glances at the title. CSE undergraduate at AIUB. Where data meets the real world.">
   </a>
 </p>
 
 <p align="center">
+  <a href="https://mohaimenur007.github.io/"><img src="https://img.shields.io/badge/Portfolio-mohaimenur007.github.io-8E9A74?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=4B5639" alt="Portfolio: mohaimenur007.github.io"></a>
+  <a href="https://mohaimenur007.github.io/Mohaimenur_Rahman_CV.pdf"><img src="https://img.shields.io/badge/CV-Download_PDF-8E9A74?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=4B5639" alt="CV: download PDF"></a>
+  <br>
   <img src="https://img.shields.io/badge/AIUB-CSE_Undergraduate-8E9A74?style=for-the-badge&labelColor=4B5639" alt="AIUB: CSE undergraduate">
   <img src="https://img.shields.io/badge/Based_in-Dhaka-8E9A74?style=for-the-badge&labelColor=4B5639" alt="Based in Dhaka">
   <a href="https://www.linkedin.com/in/mohaimenur-rahman-317b82251/"><img src="https://img.shields.io/badge/LinkedIn-Mohaimenur_Rahman-8E9A74?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=4B5639" alt="LinkedIn: Mohaimenur Rahman"></a>
@@ -12,6 +15,8 @@
 </p>
 
 I'm **Mohaimenur Rahman Mahin**, a Computer Science and Engineering undergraduate at American International University-Bangladesh (AIUB) in Dhaka. I'm interested in machine learning and data science, and I'm doing research in both. I'm looking for data internships and research opportunities.
+
+**See my full portfolio, with projects, research and CV, at [mohaimenur007.github.io](https://mohaimenur007.github.io/).**
 
 ### Things I've built
 
@@ -47,4 +52,4 @@ Machine learning on health and environmental data, from cleaning the data to the
 
 <br><br>
 
-<p align="center"><sub>MACHINE LEARNING · DATA SCIENCE &nbsp;—&nbsp; <a href="https://www.linkedin.com/in/mohaimenur-rahman-317b82251/">LinkedIn</a></sub></p>
+<p align="center"><sub>MACHINE LEARNING · DATA SCIENCE &nbsp;—&nbsp; <a href="https://mohaimenur007.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/mohaimenur-rahman-317b82251/">LinkedIn</a></sub></p>
