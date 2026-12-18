@@ -61,3 +61,5 @@ Machine learning on health and environmental data, from cleaning the data to the
 <br><br>
 
 <p align="center"><sub>MACHINE LEARNING · DATA SCIENCE &nbsp;—&nbsp; <a href="https://mohaimenur007.github.io/mahinuss.com/">Portfolio</a> · <a href="https://www.linkedin.com/in/mohaimenur-rahman-317b82251/">LinkedIn</a></sub></p>
+
+<p align="center"><sub>© 2026 Mohaimenur Rahman Mahin · All rights reserved · Reusing any part of my repositories needs my written permission (<a href="LICENSE">license</a>)</sub></p>
