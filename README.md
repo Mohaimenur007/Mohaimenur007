@@ -30,13 +30,6 @@ I'm **Mohaimenur Rahman Mahin**, a Computer Science and Engineering undergraduat
   </picture>
 </a>
 
-<a href="https://github.com/Mohaimenur007/Maternal_health_risk_paper">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-maternal-dark.svg">
-    <img src="assets/card-maternal.svg" width="100%" alt="Maternal Health Risk, research project: predicts low, moderate or high pregnancy risk from antenatal-care data with a GA-optimized hybrid ensemble, 96.3% accuracy and 0.99 ROC-AUC on 30,000 records. Python, scikit-learn, SHAP.">
-  </picture>
-</a>
-
 <p>
   <a href="https://github.com/Mohaimenur007/MYPROJECT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-foodshare-dark.svg"><img src="assets/card-foodshare.svg" width="49%" alt="FoodShare, team project: food donation platform with five user roles, role-based access, session management and audit logging."></picture></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-building-dark.svg"><img src="assets/card-building.svg" width="49%" alt="Smart Building, proposed HCI course project: four ESP32 controllers, a guard-room display, a dashboard and Telegram alerts, on a budget under 10,000 BDT."></picture>
