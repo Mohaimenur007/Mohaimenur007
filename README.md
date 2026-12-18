@@ -40,17 +40,21 @@ I'm **Mohaimenur Rahman Mahin**, a Computer Science and Engineering undergraduat
 Machine learning on health and environmental data, from cleaning the data to the model to the paper.
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/research-pm25-dark.svg"><img src="assets/research-pm25.svg" width="32%" alt="Predicting PM2.5 in Dhaka, paper in progress: a new data-driven model for forecasting fine particles in the air."></picture>
+  <a href="https://github.com/Mohaimenur007/PM2.5-Prediction-Bangladesh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/research-pm25-dark.svg"><img src="assets/research-pm25.svg" width="32%" alt="Predicting PM2.5 in Dhaka, paper in progress: a new data-driven model for forecasting fine particles in the air."></picture></a>
   <a href="https://github.com/Mohaimenur007/Maternal_health_risk_paper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/research-maternal-dark.svg"><img src="assets/research-maternal.svg" width="32%" alt="Maternal Health Risk, paper in progress: predicting a mother's risk level (low, moderate, high)."></picture></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/research-mangrove-dark.svg"><img src="assets/research-mangrove.svg" width="32%" alt="Mangrove Aquaculture, literature review: integrated vs non-integrated systems from environmental and microbial features."></picture>
 </p>
 
 ### Toolbox
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,js,mysql,php,html,css,r,java,cpp&theme=dark" alt="Python, JavaScript, MySQL, PHP, HTML, CSS, R, Java, C++"><br>
-  <img src="https://skillicons.dev/icons?i=cs,bootstrap,git,github,vscode&theme=dark" alt="C#, Bootstrap, Git, GitHub, VS Code"><img src="assets/toolbox-data.svg" alt="pandas, NumPy, Power BI">
-</p>
+<sub>LANGUAGES</sub><br>
+<img src="https://skillicons.dev/icons?i=py,js,mysql,php,html,css,r,java,cpp,cs&theme=dark" alt="Python, JavaScript, MySQL, PHP, HTML, CSS, R, Java, C++, C#">
+
+<sub>DATA & MACHINE LEARNING</sub><br>
+<img src="assets/toolbox-pandas-numpy.svg" alt="pandas, NumPy"><img src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="scikit-learn"><img src="assets/toolbox-powerbi-excel.svg" alt="Power BI, Excel">
+
+<sub>WEB, TOOLS & CLOUD</sub><br>
+<img src="https://skillicons.dev/icons?i=bootstrap,git,github,vscode,gcp&theme=dark" alt="Bootstrap, Git, GitHub, VS Code, Google Cloud">
 
 <sub>Also: machine learning · data analysis · statistical analysis · web security · ESP32 · Microsoft Office · documentation</sub>
 
