@@ -32,7 +32,7 @@ I'm **Mohaimenur Rahman Mahin**, a Computer Science and Engineering undergraduat
 
 <p>
   <a href="https://github.com/Mohaimenur007/MYPROJECT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-foodshare-dark.svg"><img src="assets/card-foodshare.svg" width="49%" alt="FoodShare, team project: food donation platform with five user roles, role-based access, session management and audit logging."></picture></a>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-building-dark.svg"><img src="assets/card-building.svg" width="49%" alt="Smart Building, proposed HCI course project: four ESP32 controllers, a guard-room display, a dashboard and Telegram alerts, on a budget under 10,000 BDT."></picture>
+  <a href="https://github.com/Mohaimenur007/Smart-Building-Monitoring-System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-building-dark.svg"><img src="assets/card-building.svg" width="49%" alt="Smart Building, proposed HCI course project: four ESP32 controllers, a guard-room display, a dashboard and Telegram alerts, on a budget under 10,000 BDT."></picture></a>
 </p>
 
 ### Research in progress
